@@ -1,0 +1,29 @@
+{
+  "name": "main-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rsbuild build",
+    "dev": "rsbuild dev --open",
+    "format": "prettier --write .",
+    "preview": "rsbuild preview"
+  },
+  "dependencies": {
+    "@ant-design/icons": "~5.6.1",
+    "antd": "^5.29.1",
+    "dayjs": "^1.11.19",
+    "garfish": "^1.19.7",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router": "^7.9.6"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "^1.6.4",
+    "@rsbuild/plugin-react": "^1.4.2",
+    "@types/react": "^19.2.4",
+    "@types/react-dom": "^19.2.3",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3"
+  }
+}
